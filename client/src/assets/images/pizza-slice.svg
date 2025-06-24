@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <path d="M12,2 L22,20 H2 L12,2 Z" fill="#DC2626"/>
+        <path d="M12,5 L5,18 H19 L12,5 Z" fill="#FFFFFF" fill-rule="nonzero"/>
+        <circle fill="#DC2626" cx="12" cy="10" r="1"/>
+        <circle fill="#DC2626" cx="9" cy="14" r="1"/>
+        <circle fill="#DC2626" cx="15" cy="14" r="1"/>
+    </g>
+</svg>

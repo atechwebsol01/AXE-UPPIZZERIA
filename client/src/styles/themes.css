@@ -1,0 +1,84 @@
+/* client/src/styles/themes.css */
+/* Color Themes */
+
+/**
+ * Default (Red) Theme
+ * Primary: Red shades
+ * Secondary: Amber shades
+ */
+ .theme-red {
+    --color-primary: #DC2626; /* Red-600 */
+    --color-primary-light: #EF4444; /* Red-500 */
+    --color-primary-dark: #991B1B; /* Red-800 */
+    --color-secondary: #F59E0B; /* Amber-500 */
+    --color-secondary-light: #FCD34D; /* Amber-300 */
+    --color-secondary-dark: #B45309; /* Amber-700 */
+  }
+  
+  /**
+   * Blue Theme
+   * Primary: Blue shades
+   * Secondary: Yellow shades
+   */
+  .theme-blue {
+    --color-primary: #2563EB; /* Blue-600 */
+    --color-primary-light: #3B82F6; /* Blue-500 */
+    --color-primary-dark: #1D4ED8; /* Blue-700 */
+    --color-secondary: #EAB308; /* Yellow-500 */
+    --color-secondary-light: #FDE047; /* Yellow-300 */
+    --color-secondary-dark: #A16207; /* Yellow-700 */
+  }
+  
+  /**
+   * Green Theme
+   * Primary: Green shades
+   * Secondary: Purple shades
+   */
+  .theme-green {
+    --color-primary: #16A34A; /* Green-600 */
+    --color-primary-light: #22C55E; /* Green-500 */
+    --color-primary-dark: #15803D; /* Green-700 */
+    --color-secondary: #9333EA; /* Purple-600 */
+    --color-secondary-light: #A855F7; /* Purple-500 */
+    --color-secondary-dark: #7E22CE; /* Purple-700 */
+  }
+  
+  /**
+   * Purple Theme
+   * Primary: Purple shades
+   * Secondary: Pink shades
+   */
+  .theme-purple {
+    --color-primary: #9333EA; /* Purple-600 */
+    --color-primary-light: #A855F7; /* Purple-500 */
+    --color-primary-dark: #7E22CE; /* Purple-700 */
+    --color-secondary: #EC4899; /* Pink-500 */
+    --color-secondary-light: #F472B6; /* Pink-400 */
+    --color-secondary-dark: #BE185D; /* Pink-700 */
+  }
+  
+  /**
+   * Orange Theme
+   * Primary: Orange shades
+   * Secondary: Teal shades
+   */
+  .theme-orange {
+    --color-primary: #EA580C; /* Orange-600 */
+    --color-primary-light: #F97316; /* Orange-500 */
+    --color-primary-dark: #C2410C; /* Orange-700 */
+    --color-secondary: #0D9488; /* Teal-600 */
+    --color-secondary-light: #14B8A6; /* Teal-500 */
+    --color-secondary-dark: #0F766E; /* Teal-700 */
+  }
+  
+  /* Dark Mode Overrides */
+  .dark.theme-red,
+  .dark.theme-blue,
+  .dark.theme-green,
+  .dark.theme-purple,
+  .dark.theme-orange {
+    --color-text: #F9FAFB; /* Gray-50 */
+    --color-text-light: #D1D5DB; /* Gray-300 */
+    --color-background: #111827; /* Gray-900 */
+    --color-background-dark: #1F2937; /* Gray-800 */
+  }
