@@ -1,20 +1,3 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="offerGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#4CAF50;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#81C784;stop-opacity:1" />
-    </linearGradient>
-    <filter id="offerShadow">
-      <feDropShadow dx="2" dy="2" stdDeviation="2" flood-opacity="0.2"/>
-    </filter>
-  </defs>
-  <rect width="100%" height="100%" fill="#fff"/>
-  <circle cx="200" cy="150" r="100" fill="url(#offerGradient)" filter="url(#offerShadow)"/>
-  <text x="200" y="140" text-anchor="middle" font-family="Arial" font-size="48" fill="#fff" filter="url(#offerShadow)">
-    50%
-  </text>
-  <text x="200" y="170" text-anchor="middle" font-family="Arial" font-size="24" fill="#fff">
-    OFF
-  </text>
-</svg>
+version https://git-lfs.github.com/spec/v1
+oid sha256:e75e42ceafffcc9528b610e8b442945295d5c5347519a1f9af01e9d33cbd9ad4
+size 918
