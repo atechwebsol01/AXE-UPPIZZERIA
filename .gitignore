@@ -52,6 +52,9 @@ docker-compose.override.yml
 /client/.env
 /client/.env.production
 /client/public/uploads
+client/build.zip
+client.zip
+client/public/images/hero/hero-pizza.svg
 
 # OS-specific
 Thumbs.db
